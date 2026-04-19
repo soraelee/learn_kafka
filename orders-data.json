@@ -1,0 +1,5 @@
+{"order_id": 1, "menu": "Hamburger", "price": 5000, "quantity": 2, "customer_id": 101, "order_time": "2025-01-01T12:30:00"}
+{"order_id": 2, "menu": "Cheeseburger", "price": 6000, "quantity": 1, "customer_id": 102, "order_time": "2025-01-01T12:33:00"}
+{"order_id": 3, "menu": "Chicken Sandwich", "price": 7000, "quantity": 3, "customer_id": 103, "order_time": "2025-01-01T12:35:00"}
+{"order_id": 4, "menu": "Hamburger", "price": 5000, "quantity": 1, "customer_id": 101, "order_time": "2025-01-01T12:37:00"}
+{"order_id": 5, "menu": "Bulgogi Burger", "price": 8000, "quantity": 2, "customer_id": 104, "order_time": "2025-01-01T12:40:00"}

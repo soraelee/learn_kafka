@@ -1,0 +1,8 @@
+kafka-python==2.0.2
+Faker==19.13.0
+pyspark==3.4.1
+py4j==0.10.9.5
+
+apache-airflow==2.7.3
+psycopg2-binary==2.9.9
+sqlalchemy==1.4.52

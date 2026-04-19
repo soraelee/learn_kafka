@@ -1,0 +1,4 @@
+101:{"customer_id": 101, "name": "김철수", "email": "kim@example.com", "level": "Gold"}
+102:{"customer_id": 102, "name": "이영희", "email": "lee@example.com", "level": "Silver"}
+103:{"customer_id": 103, "name": "박민수", "email": "park@example.com", "level": "Bronze"}
+104:{"customer_id": 104, "name": "정지연", "email": "jung@example.com", "level": "Gold"}

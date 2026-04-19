@@ -1,0 +1,25 @@
+{"order_id": 6, "menu": "Americano", "price": 4500, "quantity": 2, "customer_id": 105, "order_time": "2025-01-01T08:02:00"}
+{"order_id": 7, "menu": "Latte", "price": 5500, "quantity": 1, "customer_id": 106, "order_time": "2025-01-01T08:05:00"}
+{"order_id": 8, "menu": "Croissant", "price": 3500, "quantity": 3, "customer_id": 105, "order_time": "2025-01-01T08:05:30"}
+{"order_id": 9, "menu": "Americano", "price": 4500, "quantity": 1, "customer_id": 107, "order_time": "2025-01-01T08:07:00"}
+{"order_id": 10, "menu": "Sandwich", "price": 6500, "quantity": 1, "customer_id": 108, "order_time": "2025-01-01T08:10:00"}
+{"order_id": 11, "menu": "Latte", "price": 5500, "quantity": 2, "customer_id": 109, "order_time": "2025-01-01T08:12:00"}
+{"order_id": 12, "menu": "Americano", "price": 4500, "quantity": 1, "customer_id": 110, "order_time": "2025-01-01T08:14:00"}
+{"order_id": 13, "menu": "Bagel", "price": 4000, "quantity": 2, "customer_id": 111, "order_time": "2025-01-01T08:15:00"}
+{"order_id": 14, "menu": "Hamburger", "price": 5000, "quantity": 1, "customer_id": 112, "order_time": "2025-01-01T11:30:00"}
+{"order_id": 15, "menu": "Cheeseburger", "price": 6000, "quantity": 2, "customer_id": 113, "order_time": "2025-01-01T11:32:00"}
+{"order_id": 16, "menu": "French Fries", "price": 3000, "quantity": 3, "customer_id": 114, "order_time": "2025-01-01T11:35:00"}
+{"order_id": 17, "menu": "Hamburger", "price": 5000, "quantity": 2, "customer_id": 115, "order_time": "2025-01-01T11:37:00"}
+{"order_id": 18, "menu": "Coke", "price": 2000, "quantity": 4, "customer_id": 113, "order_time": "2025-01-01T11:38:00"}
+{"order_id": 19, "menu": "Chicken Sandwich", "price": 7000, "quantity": 2, "customer_id": 116, "order_time": "2025-01-01T11:40:00"}
+{"order_id": 20, "menu": "Hamburger", "price": 5000, "quantity": 1, "customer_id": 117, "order_time": "2025-01-01T11:41:00"}
+{"order_id": 21, "menu": "Cheeseburger", "price": 6000, "quantity": 1, "customer_id": 118, "order_time": "2025-01-01T11:44:00"}
+{"order_id": 22, "menu": "Chicken Sandwich", "price": 7000, "quantity": 1, "customer_id": 119, "order_time": "2025-01-01T11:45:00"}
+{"order_id": 23, "menu": "Steak", "price": 15000, "quantity": 2, "customer_id": 120, "order_time": "2025-01-01T18:02:00"}
+{"order_id": 24, "menu": "Pasta", "price": 12000, "quantity": 1, "customer_id": 121, "order_time": "2025-01-01T18:05:00"}
+{"order_id": 25, "menu": "Wine", "price": 9000, "quantity": 2, "customer_id": 120, "order_time": "2025-01-01T18:07:00"}
+{"order_id": 26, "menu": "Steak", "price": 15000, "quantity": 1, "customer_id": 122, "order_time": "2025-01-01T18:12:00"}
+{"order_id": 27, "menu": "Salad", "price": 8000, "quantity": 1, "customer_id": 123, "order_time": "2025-01-01T18:15:00"}
+{"order_id": 28, "menu": "Pasta", "price": 12000, "quantity": 2, "customer_id": 124, "order_time": "2025-01-01T18:18:00"}
+{"order_id": 29, "menu": "Cheesecake", "price": 7000, "quantity": 3, "customer_id": 125, "order_time": "2025-01-01T18:22:00"}
+{"order_id": 30, "menu": "Ice Cream", "price": 5000, "quantity": 2, "customer_id": 126, "order_time": "2025-01-01T18:25:00"}
